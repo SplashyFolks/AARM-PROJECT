@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/surface">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Add appliance" android:textSize="28sp" android:textStyle="bold" android:textColor="@color/ink" />
+        <EditText android:id="@+id/inputName" android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="20dp" android:hint="Appliance name" />
+        <Spinner android:id="@+id/inputCategory" android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="8dp" />
+        <EditText android:id="@+id/inputBrand" android:layout_width="match_parent" android:layout_height="54dp"
+            android:hint="Brand" />
+        <EditText android:id="@+id/inputPurchaseDate" android:layout_width="match_parent" android:layout_height="54dp"
+            android:hint="Purchase date (YYYY-MM-DD)" />
+        <EditText android:id="@+id/inputPurchasePrice" android:layout_width="match_parent" android:layout_height="54dp"
+            android:hint="Purchase price (PKR)" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/inputReplacementPrice" android:layout_width="match_parent" android:layout_height="54dp"
+            android:hint="Replacement price (PKR)" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/inputLife" android:layout_width="match_parent" android:layout_height="54dp"
+            android:hint="Expected life (years)" android:inputType="number" />
+        <Button android:id="@+id/btnSaveAppliance" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="16dp" android:text="Save appliance" android:backgroundTint="@color/brand_blue" />
+    </LinearLayout>
+</ScrollView>

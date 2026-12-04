@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/surface">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/symptomTitle" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Check symptoms"
+            android:textSize="28sp" android:textStyle="bold" android:textColor="@color/ink" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="Select everything you notice."
+            android:textColor="@color/muted" />
+        <CheckBox android:id="@+id/check1" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+        <CheckBox android:id="@+id/check2" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/check3" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/check4" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:id="@+id/repairQuote" android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="12dp" android:hint="Repair quotation (PKR)"
+            android:inputType="numberDecimal" />
+        <Button android:id="@+id/btnSeeResult" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:text="Analyze decision"
+            android:backgroundTint="@color/brand_yellow" android:textColor="@color/ink" />
+    </LinearLayout>
+</ScrollView>
